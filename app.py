@@ -1,10 +1,10 @@
 import streamlit as st
 import urllib.parse
 
-st.set_page_config(page_title="Catálogo de Cursos", page_icon="✂️")
+st.set_page_config(page_title="Centro Técnico Viky - Cursos", page_icon="✂️")
 
-st.title("🎓 Cursos Habilitados")
-st.write("Selecciona un curso para consultar su matrícula, mensualidad, duración y detalles.")
+st.title("🎓 Centro Técnico Viky")
+st.write("Cursos Habilitados")
 
 # Diccionario con tus cursos reales
 cursos = {
