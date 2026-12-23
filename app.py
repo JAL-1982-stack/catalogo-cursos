@@ -1,10 +1,10 @@
 import streamlit as st
 import urllib.parse
 
-st.set_page_config(page_title="Centro Técnico Viky - Cursos", page_icon="✂️")
+st.set_page_config(page_title="Catálogo de Cursos", page_icon="✂️")
 
-st.title("🎓 Centro Técnico Viky")
-st.write("Cursos Habilitados")
+st.title("🎓 Cursos Habilitados")
+st.write("Selecciona un curso para consultar su matrícula, mensualidad, duración y detalles.")
 
 # Diccionario con tus cursos reales
 cursos = {
@@ -20,14 +20,14 @@ cursos = {
         "mensualidad": "Gs. 400.000",
         "duracion": "6 meses",
         "certificado": "Gs. 250.000",
-        "descripcion": "Softgel."
+        "descripcion": "Técnica en esmaltado semipermanente, Softgel, polygel, acrilica, anatomía de las uñas y bioseguridad e higiene profesional."
     },
     "Pedicura": {
-        "matricula": "Gs. 150.000",
+        "matricula": "Gs. 250.000",
         "mensualidad": "Gs. 400.000",
-        "duracion": "6 meses",
-        "certificado": "A consultar",
-        "descripcion": "Próximamente más detalles del programa."
+        "duracion": "4 meses",
+        "certificado": "Gs. 250.000",
+        "descripcion": "Anatomía básica del pie y la uña, bioseguridad e higiene profesional, spa de pie, masaje podal, uso de óleos, extraccion de uñas encarnadas sin grado, cuidado y tratamiento estético de callosidades, podología preventiva."
     },
     "Colorimetría Capilar": {
         "matricula": "Gs. 200.000",
@@ -38,7 +38,7 @@ cursos = {
     },
     "Master en Colorimetría Capilar": {
         "matricula": "Gs. 200.000",
-        "mensualidad": "Gs. 300.000",
+        "mensualidad": "Gs. 400.000",
         "duracion": "6 meses",
         "certificado": "A consultar",
         "descripcion": "Teoría y práctica avanzada."
@@ -47,15 +47,15 @@ cursos = {
         "matricula": "Gs. 150.000",
         "mensualidad": "Gs. 250.000",
         "duracion": "6 meses",
-        "certificado": "A consultar",
-        "descripcion": "Próximamente más detalles del programa."
+        "certificado": "Gs. 250.000",
+        "descripcion": "Bioseguridad, ética y estación de trabajo, tricología y cuidado del cabello, usos de herramientas, técnica de peinados, corte, atención al clientes.."
     },
     "Peluquería Avanzada (Perfeccionamiento)": {
         "matricula": "Gs. 150.000",
         "mensualidad": "Gs. 300.000",
         "duracion": "6 meses",
-        "certificado": "A consultar",
-        "descripcion": "Próximamente más detalles del programa."
+        "certificado": "Gs. 250.000",
+        "descripcion": "Bioseguridad, ética y estación de trabajo, tratamientos capilar, técnica de peinados, atención al clientes."
     }
 }
 
