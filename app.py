@@ -1,9 +1,11 @@
 import streamlit as st
 import urllib.parse
 
-st.set_page_config(page_title="Catálogo de Cursos", page_icon="✂️")
+st.set_page_config(page_title="Centro Técnico Viky", page_icon="✂️")
 
-st.title("🎓 Cursos Habilitados")
+st.image("logo_viky.png", width=150)
+st.title(" CENTRO TECNICO VIKY")
+st.subheader("🎓Cursos habilitados")
 st.write("Selecciona un curso para consultar su matrícula, mensualidad, duración y detalles.")
 
 # Diccionario con tus cursos reales
@@ -36,7 +38,7 @@ cursos = {
         "certificado": "A consultar",
         "descripcion": "Teórica y práctica."
     },
-    "Master en Colorimetría Capilar": {
+    "Masterado en Colorimetría Capilar": {
         "matricula": "Gs. 200.000",
         "mensualidad": "Gs. 400.000",
         "duracion": "6 meses",
