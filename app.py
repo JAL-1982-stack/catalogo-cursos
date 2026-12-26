@@ -22,6 +22,8 @@ cursos = {
         "mensualidad": "Gs. 400.000",
         "duracion": "6 meses",
         "certificado": "Gs. 250.000",
+        "inicio de clase": "17/02/2027",
+        "días de clases": "miércoles",
         "descripcion": "Técnica en esmaltado semipermanente, Softgel, polygel, acrilica, anatomía de las uñas y bioseguridad e higiene profesional."
     },
     "Pedicura": {
@@ -29,6 +31,8 @@ cursos = {
         "mensualidad": "Gs. 400.000",
         "duracion": "4 meses",
         "certificado": "Gs. 250.000",
+        "inicio de clase": "20/01/2027",
+        "días de clases": "miércoles",
         "descripcion": "Anatomía básica del pie y la uña, bioseguridad e higiene profesional, spa de pie, masaje podal, uso de óleos, extraccion de uñas encarnadas sin grado, cuidado y tratamiento estético de callosidades, podología preventiva."
     },
     "Colorimetría Capilar": {
@@ -74,11 +78,13 @@ col1, col2 = st.columns(2)
 with col1:
     st.info(f"*Matrícula*\n\n{datos['matricula']}")
     st.warning(f"*Duración*\n\n{datos['duracion']}")
-
+    if "inicio de clase" in datos:
+        st.info(f"**Inicio de clase**\n\n{datos['inicio de clase']}")
 with col2:
     st.success(f"*Mensualidad*\n\n{datos['mensualidad']}")
     st.error(f"*Certificado*\n\n{datos['certificado']}")
-
+    if "días de clases" in datos:
+       st.success(f"**Días de clase**\n\n{datos['días de clases']}")
 st.divider()
 
 # Configuración del botón de WhatsApp (REEMPLAZA CON TU NÚMERO)
